@@ -1,0 +1,9 @@
+<?xml version = "1.0" encoding="UTF-8"?><!--CMAHG: Declaracion XML : version y codificacion-->
+<catalogo> <!-- Elemento raiz unico del elemento-->
+    <libro id="bk101"> <!--Elemento hijo con atributo 'id'-->
+        <titulo>Programacion Java</titulo> <!--Texto del titulo-->
+<autor> Clarence Hernandez</autor> <!--Autor del libro-->
+<precio moneda="USD">25.50</precio><!--Elemento con atributo y contenido numerico-->
+<publicacion>2023-09-01</publicacion> <!--Fecha en formato ISO 8601 -->
+    </libro>
+</catalogo> 

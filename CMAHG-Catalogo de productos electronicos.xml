@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CMAHG: Catalogo de productos electronicos -->
+<catalogo> 
+
+  <!-- Producto 1 -->
+  <producto>
+    <nombre>Dell pro</nombre> 
+    <descripcion>Una computadora de escritorio excelente para el trabajo diario</descripcion>
+    <precio>7424</precio> 
+    <caracteristicas> 
+      <caracteristica nombre="Sistema operativo">Windows 11</caracteristica>
+      <caracteristica nombre="Procesador">Intel Core i5</caracteristica>
+      <caracteristica nombre="Memoria RAM">8 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 2 -->
+  <producto>
+    <nombre>Hp Probook</nombre>
+    <descripcion>Una computadora perfecta para trabajar</descripcion>
+    <precio>9195</precio>
+    <caracteristicas>
+      <caracteristica nombre="Sistema Operativo">Windows 11 pro</caracteristica>
+      <caracteristica nombre="Procesador">Intel Core ultra 5</caracteristica>
+      <caracteristica nombre="Memoria">16GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 3 -->
+  <producto>
+    <nombre>Logitech Gamepad</nombre>
+    <descripcion>Un control comodo con cable para jugar </descripcion>
+    <precio>206</precio>
+    <caracteristicas>
+      <caracteristica nombre="Dipositivo entrada">Numero de botones:10</caracteristica>
+      <caracteristica nombre="Requisitos del sistema">Consola de juego compatibles:pc</caracteristica>
+      <caracteristica nombre="Sujecion Comoda">Para jugar mas con menos esfuerzo</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 4 -->
+  <producto>
+    <nombre>Celular Samsung A06 </nombre>
+    <descripcion>Celular samsung solamente para uso diario </descripcion>
+    <precio>635</precio>
+    <caracteristicas>
+      <caracteristica nombre="Memoria Ram">4GB</caracteristica>
+      <caracteristica nombre="Almacenamiento ">64GB</caracteristica>
+      <caracteristica nombre="Pantalla">6.7</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 5 -->
+  <producto>
+    <nombre>Mouse Logitech </nombre>
+    <descripcion>Mouse Alambrico para trabajar perfectamente</descripcion>
+    <precio>49</precio>
+    <caracteristicas>
+      <caracteristica nombre="Especificaciones tecnicas:">Numeros de botones:3</caracteristica>
+      <caracteristica nombre="Requisitos del sistema  ">Windows,Mac,Linux.Chrome</caracteristica>
+      <caracteristica nombre="Detalles fisicos">180cm longitud del cable</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 6 -->
+  <producto>
+    <nombre>Teclado y mouse</nombre>
+    <descripcion>Combo de teclado para computadora de escritorio o portatil</descripcion>
+    <precio>246</precio>
+    <caracteristicas>
+      <caracteristica nombre="Teclado:">2 baterias AAA</caracteristica>
+      <caracteristica nombre="Teclado ">Nano receptor USB</caracteristica>
+      <caracteristica nombre="Mouse">1 pila AA</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 7 -->
+  <producto>
+    <nombre>Control Generico Inalambrico</nombre>
+    <descripcion>Control de ps4 recargable estilo camuflaje</descripcion>
+    <precio>171</precio>
+    <caracteristicas>
+      <caracteristica nombre="Conectividad:">Bluetooth Inalambrico</caracteristica>
+      <caracteristica nombre="Bateria ">Recargable</caracteristica>
+      <caracteristica nombre="Audio de entrada">3.5mm</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 8 -->
+  <producto>
+    <nombre>Redmi buds 6 play </nombre>
+    <descripcion>Audifomos redmi de color negro ideal para escuchar musica</descripcion>
+    <precio>110</precio>
+    <caracteristicas>
+      <caracteristica nombre="Duracion de bateria:">36 horas</caracteristica>
+      <caracteristica nombre="Color ">Negro</caracteristica>
+      <caracteristica nombre="Conexion inalambrica">Bluetooth 5.4</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 9 -->
+  <producto>
+    <nombre>Go 5 bocina portatil Bluetooth </nombre>
+    <descripcion>Bocina de color negro pequeña para llevarlas a todos lados </descripcion>
+    <precio>329</precio>
+    <caracteristicas>
+      <caracteristica nombre="Relacion señal:">85 db</caracteristica>
+      <caracteristica nombre="Bateria ">Carga en 3 horas</caracteristica>
+      <caracteristica nombre="Tiempo maximo de carga">8 horas</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <!-- Producto 10 -->
+  <producto>
+    <nombre>Mini reproductor de musica MP3  </nombre>
+    <descripcion>Reproductor de musica pequeño con radio y bluetooth </descripcion>
+    <precio>129</precio>
+    <caracteristicas>
+      <caracteristica nombre="Bateria:">Polimero</caracteristica>
+      <caracteristica nombre="Formato de imagen ">JPG</caracteristica>
+      <caracteristica nombre="Idioma">Ingles y español</caracteristica>
+    </caracteristicas>
+  </producto>
+
+</catalogo>

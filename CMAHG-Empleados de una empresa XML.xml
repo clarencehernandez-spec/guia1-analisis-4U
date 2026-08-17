@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<empleados>
+   
+
+    <!-- Registro del primer compañero -->
+    <empleado>
+        <nombre>Byron</nombre>
+        <apellido>Bolaj</apellido>
+        <edad>17</edad>
+        <departamento>Sistemas</departamento>
+        <cargo>Desarrollador Junior</cargo>
+    </empleado>
+
+    <!-- Registro del segundo compañero -->
+    <empleado>
+        <nombre>Hector</nombre>
+        <apellido>De la Cruz</apellido>
+        <edad>17</edad>
+        <departamento>Soporte Técnico</departamento>
+        <cargo>Técnico de Redes</cargo>
+    </empleado>
+
+    <!-- Registro del tercer compañero -->
+    <empleado>
+        <nombre>Marlon</nombre>
+        <apellido>Astun</apellido>
+        <edad>17</edad>
+        <departamento>Diseño Web</departamento>
+        <cargo>Maquetador Frontend</cargo>
+    </empleado>
+
+</empleados>
